@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="DevRivo — مطور واجهات أمامية أصنع تجارب ويب عصرية وتفاعلية.">
+  <title>DevRivo — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="القائمة الرئيسية">
+      <a class="brand" href="#top" aria-label="DevRivo الصفحة الرئيسية"><span class="brand-mark">D<span>.</span></span><span>DevRivo</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">الرئيسية</a>
+        <a href="#about">من أنا</a>
+        <a href="#skills">مهاراتي</a>
+        <a href="#projects">أعمالي</a>
+        <a href="#contact">تواصل معي</a>
+      </div>
+      <a class="nav-cta" href="#contact">لنعمل معًا <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> متاح لمشاريع جديدة</div>
+        <p class="hero-kicker">مرحبًا، أنا <span>DevRivo</span></p>
+        <h1>أحوّل الأفكار<br>إلى <span class="accent-text">تجارب رقمية.</span></h1>
+        <p class="hero-description">مطور واجهات أمامية مهتم ببناء مواقع عصرية، سريعة، وسهلة الاستخدام. أحب التفاصيل الصغيرة التي تصنع فرقًا كبيرًا.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">استكشف أعمالي <span>↙</span></a>
+          <a class="button button-ghost" href="#contact">تواصل معي</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>أفكار واضحة</span></div>
+          <div><strong>02</strong><span>كود منظم</span></div>
+          <div><strong>03</strong><span>تجربة مميزة</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="تصميم بصري تجريدي">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow"></div>
+        <div class="hero-card">
+          <div class="card-top"><span>DEV / 001</span><span class="live"><i></i> ONLINE</span></div>
+          <div class="monogram">D<span>.</span></div>
+          <div class="card-bottom"><span>BUILDING<br>THE WEB</span><span class="card-arrow">↗</span></div>
+        </div>
+        <div class="float-tag tag-code"><span>&lt;/&gt;</span> Clean Code</div>
+        <div class="float-tag tag-ui"><span>✳</span> Creative UI</div>
+        <div class="hero-index">ALEXANDRIA · EGYPT</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> اسحب للأسفل</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="section-label reveal"><span>01 / ABOUT</span><i></i></div>
+        <div class="about-content reveal">
+          <p class="small-heading">نبذة عني</p>
+          <h2>أؤمن أن الموقع الجيد<br>يجمع بين <span class="accent-text">الجمال والوظيفة.</span></h2>
+          <p class="body-copy">أنا مطور Frontend أركز على تحويل التصاميم والأفكار إلى واجهات ويب عملية وجذابة. أستمتع بالتعلم المستمر، وتجربة أفكار جديدة، وبناء مشاريع تحل مشكلات حقيقية.</p>
+          <div class="about-facts">
+            <div><strong>01</strong><span>أهتم بالتفاصيل</span></div>
+            <div><strong>02</strong><span>أتعلم باستمرار</span></div>
+            <div><strong>03</strong><span>أحب الإبداع</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <div><span class="section-index">02 / SKILLS</span><h2>الأدوات التي <span class="accent-text">أستخدمها.</span></h2></div>
+        <p>أدوات تساعدني على بناء واجهات متجاوبة وتجارب استخدام سلسة.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon">&lt;/&gt;</div><h3>HTML5</h3><p>بناء هيكل واضح ومنظم للصفحات.</p><span class="skill-line"><i style="width:90%"></i></span></article>
+        <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>CSS3</h3><p>تصميم مرن، متجاوب، وحركات ناعمة.</p><span class="skill-line"><i style="width:86%"></i></span></article>
+        <article class="skill-card reveal"><div class="skill-icon">{ }</div><h3>JavaScript</h3><p>إضافة التفاعل والمنطق إلى الواجهات.</p><span class="skill-line"><i style="width:76%"></i></span></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Responsive UI</h3><p>تجربة مناسبة للموبايل والكمبيوتر.</p><span class="skill-line"><i style="width:88%"></i></span></article>
+      </div>
+      <p class="skills-note">مستويات المهارات هنا قابلة للتعديل حسب خبرتك الفعلية.</p>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-index">03 / SELECTED WORK</span><h2>مشاريع <span class="accent-text">مختارة.</span></h2></div>
+          <p>نماذج من أفكار ومشاريع أعمل على تطويرها.</p>
+        </div>
+        <div class="project-filters reveal" role="group" aria-label="تصفية المشاريع">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="web">مواقع ويب</button>
+          <button class="filter-btn" data-filter="creative">إبداعي</button>
+          <button class="filter-btn" data-filter="game">ألعاب</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-basma reveal" data-category="web">
+            <div class="project-visual basma-visual"><span class="visual-label">ART COMMUNITY</span><div class="basma-symbol">ب</div><span class="visual-word">بَصْمَة</span></div>
+            <div class="project-info"><div><span class="project-type">منصة فنية · 2026</span><h3>بصمة — Basma</h3></div><span class="project-number">01</span></div>
+            <p>مجتمع رقمي للفنانين لعرض أعمالهم والتواصل ومشاركة الإبداع.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card project-lev reveal" data-category="game">
+            <div class="project-visual lev-visual"><span class="visual-label">PSYCHOLOGICAL EXPERIENCE</span><div class="lev-title">ليف<span>.</span></div><span class="lev-subtitle">ما وراه ليف</span></div>
+            <div class="project-info"><div><span class="project-type">لعبة ويب · 2026</span><h3>LEV — ليف</h3></div><span class="project-number">02</span></div>
+            <p>تجربة لعبة مصرية تمزج الحياة اليومية بالغموض والرعب النفسي.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card project-lab reveal" data-category="creative">
+            <div class="project-visual lab-visual"><span class="visual-label">INTERACTIVE EXPERIMENT</span><div class="lab-rings"><i></i><i></i><i></i></div><span class="lab-word">COLOR<br>IN MOTION</span></div>
+            <div class="project-info"><div><span class="project-type">تجربة تفاعلية · 2026</span><h3>Color Motion</h3></div><span class="project-number">03</span></div>
+            <p>تجربة بصرية تفاعلية تعتمد على الحركة وتغيّر الألوان مع اللمس.</p>
+            <div class="project-tags"><span>CSS Motion</span><span>JavaScript</span><span>Interaction</span></div>
+          </article>
+        </div>
+        <p class="project-hint">يمكنك استبدال هذه النماذج بروابط وصور مشاريعك الفعلية.</p>
+      </div>
+    </section>
+
+    <section class="section container services-section" id="services">
+      <div class="section-heading reveal">
+        <div><span class="section-index">04 / WHAT I DO</span><h2>ماذا يمكنني <span class="accent-text">أن أقدم؟</span></h2></div>
+      </div>
+      <div class="services-list">
+        <div class="service-row reveal"><span class="service-no">01</span><h3>تطوير واجهات المواقع</h3><p>واجهات حديثة ومتجاوبة بمختلف أحجام الشاشات.</p><span class="service-arrow">↗</span></div>
+        <div class="service-row reveal"><span class="service-no">02</span><h3>تحويل التصميم إلى كود</h3><p>تنفيذ واجهات من نماذج التصميم بدقة واهتمام.</p><span class="service-arrow">↗</span></div>
+        <div class="service-row reveal"><span class="service-no">03</span><h3>إضافة التفاعلات</h3><p>حركات وتأثيرات تحسن تجربة المستخدم دون مبالغة.</p><span class="service-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap reveal">
+        <span class="section-index">05 / CONTACT</span>
+        <p class="small-heading">هل لديك فكرة؟</p>
+        <h2>لنصنع شيئًا<br><span class="accent-text">مميزًا معًا.</span></h2>
+        <p class="contact-copy">يسعدني أسمع عن مشروعك أو فكرتك. ابعتلي رسالة ونبدأ نتكلم.</p>
+        <a class="button button-primary contact-button" id="emailLink" href="mailto:hello@devrivo.com">راسلني الآن <span>↗</span></a>
+        <div class="contact-details">
+          <button class="copy-email" id="copyEmail" data-email="hello@devrivo.com">hello@devrivo.com <span>نسخ البريد</span></button>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub">GH ↗</a><a href="#" aria-label="LinkedIn">IN ↗</a><a href="#" aria-label="Facebook">FB ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#top"><span class="brand-mark">D<span>.</span></span><span>DevRivo</span></a><p>صُنع بشغف واهتمام بالتفاصيل.</p><span>© <span id="year"></span> DevRivo. جميع الحقوق محفوظة.</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
